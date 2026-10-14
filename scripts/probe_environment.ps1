@@ -127,7 +127,7 @@ if ($manifestPath) {
     if ($installDir) { $gamePath = Join-Path $libraryRoot "steamapps\common\$installDir" }
 }
 
-$blindestRoot = Join-Path $projectRoot 'references\Blindest-Dungeon'
+$blindestRoot = Join-Path $projectRoot 'native\Blindest-Dungeon'
 $offsetsPath = Join-Path $blindestRoot 'Source\Mod\src\game\offsets.h'
 $expected = @{}
 if (Test-Path -LiteralPath $offsetsPath) {

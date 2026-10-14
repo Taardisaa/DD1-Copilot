@@ -1,49 +1,29 @@
 # 第三方源码许可审计
 
-审计日期：2026-09-26
+初次审计：2026-09-26；更新核查：2026-10-15。
 
-本记录说明 DD1 Copilot 依赖或参考的第三方项目、当前公开范围，以及补齐端到端复现所需的授权。它是工程发布边界记录，不是法律意见。
+## 当前结论
 
-## 结论
+Blindest Dungeon 上游已于 2026-10-14 加入根目录 MIT 许可证，原先缺少标准再发布授权的限制已解除。MIT 允许发布其自身源码及编译派生物，条件包括保留 Vicorin 的版权署名和完整许可文本。DD1 Copilot 的自有部分继续使用根 MIT；Prism 等依赖保留各自的许可，不将完整组件统一重标为 MIT。
 
-DD1 Copilot 原创的 TypeScript MCP、中间层、测试、脚本和文档可以按根目录 MIT License 发布。当前不能把本地修改的 Blindest Dungeon 源码和 DLL 一并标成 MIT，也不应仅凭 v0.10 的“正式开源”说明推定其允许再发布。
+依照用户将私有开发快照整合为完整 public 的要求，运行必需的修改源码、语言文件、编译依赖与二进制纳入 `native/`，保留现有 DD1-Copilot 公共历史和来源清单。游戏本体、个人设置、存档、SQLite、日志和冲突文件不进入发布内容。独立 fork 不再是工程发布的必要步骤；来源历史通过固定上游基线和许可提交引用保留。
 
-这会造成一个实际限制：别人可以查看和运行 DD1 Copilot 的上层代码，但无法仅凭当前公开仓库从头构建完整的游戏侧桥接 DLL。完整复现需要上游作者补充标准许可证，或明确同意我们发布修改版源码和编译后的 DLL。
+## MIT 核查证据
 
-## Blindest Dungeon
+- 上游：https://github.com/Vicorin/Blindest-Dungeon
+- 本地修改源码基线：v0.10，`8b2d11bb48067957a7b1f48dfbe62bf76142e0f4`。
+- 新增 LICENSE 提交：`f9f7dacb403f6e4e5b3d568bf01c2d423e2893b7`，提交信息 `Create LICENSE`，UTC 时间 `2026-10-14T00:32:52Z`。
+- 固定版本文本：https://github.com/Vicorin/Blindest-Dungeon/blob/f9f7dacb403f6e4e5b3d568bf01c2d423e2893b7/LICENSE
+- GitHub REST `/license` 返回识别结果 `MIT`；全文署名 `Copyright (c) 2026 Vicorin`。
+- 许可证 Git blob：`d21227d7637918253531c15eafd61ad0642725f8`。
+- 原文本 SHA-256：`E71ADDBC5665E34A7AD24D1C8C4F5756F8D2D3D1EF7072768F42523DF92E3C28`。
+- 原文分别保存在 `licenses/Blindest-Dungeon-MIT.txt` 与 `native/Blindest-Dungeon/LICENSE`；二者逐字节一致。
 
-- 上游：<https://github.com/Vicorin/Blindest-Dungeon>
-- 本地修改基线：v0.10，commit `8b2d11bb48067957a7b1f48dfbe62bf76142e0f4`
-- 2026-09-26 在线复核的 `main` tree：`87abec3a761b5a28e84a42bff24f00d3b703eaf6`
-- 发布声明：<https://github.com/Vicorin/Blindest-Dungeon/releases/tag/v0.10>
+新增许可与升级游戏适配不是同一操作：本次保留已经使用的源码基线及本地修改，不自动合并上游 0.11 系列运行逻辑。构建/安装及实机边界见 [完整公开仓库](../architecture/008-complete-public-repository.md)。
 
-v0.10 发布说明允许任何人检查或以任何方式修改源码。这足以支撑我们当前的本地研究、修改和构建。在线主分支根目录只有 README、Source、安装器和发布包；GitHub 仓库元数据没有识别到项目许可证，递归树中也没有覆盖 Blindest Dungeon 自身代码的根 LICENSE、COPYING 或 SPDX 声明。
+## 原核查的历史背景
 
-缺少的是以下明确授权：
-
-- 复制并公开发布修改后的源码；
-- 公开发布由修改源码编译出的 DLL；
-- 将这部分代码再许可为 MIT 或其他许可证；
-- 需要保留哪些署名、通知、源码提供方式或相同许可条件。
-
-GitHub 的许可说明也区分了公开可见与获得开源许可：没有许可证时默认版权规则仍然适用，公开仓库的 GitHub 条款主要允许查看和 fork，并不自动提供一般性的复制、再发布和派生作品许可：<https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository>
-
-因此当前采取以下边界：
-
-1. 根 MIT 不覆盖 Blindest Dungeon 或我们的派生修改。
-2. 不提交上游源码、修改后的 DLL、安装器或包含派生源码片段的补丁。
-3. 允许本地持有上游源码的维护者构建和测试。
-4. 取得明确授权后，把修改放入独立 fork，保留上游提交历史、作者信息及全部第三方通知；DD1 Copilot 主仓通过文档、构建脚本或固定 commit 指向该 fork。
-
-独立 fork 比把第三方源码直接拷入主仓更清晰：上游代码的许可和历史保持独立，Copilot 自己的 MIT 范围也不会被误读。
-
-## 建议向上游确认的最小问题
-
-若上游不准备立即选择标准许可证，至少需要其公开确认：
-
-> May we publish and redistribute our modified Blindest Dungeon source code and compiled DLLs, with attribution to you and preservation of all bundled third-party license notices? If so, may we maintain those changes in a public GitHub fork?
-
-更理想的处理是由上游在仓库根目录加入 MIT、BSD-2-Clause、BSD-3-Clause、Apache-2.0、MPL-2.0 等明确许可证。具体许可证应由上游作者选择，我们不代替作者决定。
+2026-09-26 时尚未发现根 LICENSE，当时仅凭 v0.10 的“正式开源、可检查和修改”声明，未公开派生源码/DLL。这是当时的工程发布边界；2026-10-14 新 MIT 已为当前整合提供明确许可证。旧实验记录保留其当时结论，不代表当前仍被授权问题阻挡。
 
 ## Blindest 所带 Prism
 
@@ -69,7 +49,7 @@ GitHub 的许可说明也区分了公开可见与获得开源许可：没有许�
 | DarkestDungeonBot | MIT | 仅作设计参考；未复制源码 | 当前无打包义务，保留来源说明 |
 | darkest-dungeon-mcp | 源码 ISC；知识数据 CC BY-NC-SA 4.0 | 仅作接口和架构参考；知识 JSON 未采用 | 不把其知识数据混入 MIT 发布物；若以后采用，需单独署名、非商业和相同方式共享 |
 
-本次检查没有发现上述三个参考源码树或其二进制被 Git 跟踪。公开仓库只保留 `references/README.md` 的来源记录。
+上述三个参考源码树及其二进制不随仓分发；Blindest 运行组件另在 native 发布。
 
 ## npm 依赖
 
@@ -89,8 +69,8 @@ GitHub 的许可说明也区分了公开可见与获得开源许可：没有许�
 
 - [x] 根 MIT 明确只覆盖 DD1 Copilot 原创部分。
 - [x] `THIRD_PARTY_NOTICES.md` 列出直接依赖、参考项目和 Blindest/Prism 边界。
-- [x] `.gitignore` 排除第三方源码树、DLL、EXE、JAR、实机日志和存档。
-- [x] 当前 Git 跟踪文件中未发现第三方源码或二进制。
-- [ ] 上游增加标准许可证，或明确授权再发布修改源码与 DLL。
-- [ ] 获得授权后创建独立 fork，并在 fork 中保留上游历史、署名、Prism NOTICE 和 LICENSES。
-- [ ] 为每个 DLL 发布记录对应源码 commit、构建方法和 SHA-256。
+- [x] `.gitignore` 排除其他参考 checkout、临时构建、本机配置、日志和存档；对审核的 native 二进制作精确例外。
+- [x] 第三方源码和二进制按 native 目录及来源清单单独列明。
+- [x] 上游已加入标准 MIT，保留固定版本许可原文及署名。
+- [x] 采用单一公开仓库的独立 native 目录，记录上游基线、许可提交，保留署名、Prism NOTICE 和 LICENSES。
+- [x] 发布原生源码/构建入口/文件哈希与配套 DLL；下次游戏内验收独立进行。

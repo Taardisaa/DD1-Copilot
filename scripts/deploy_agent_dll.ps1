@@ -7,7 +7,7 @@ if (-not $GameDirectory) {
     throw 'Pass -GameDirectory or set DD1_GAME_DIR to the DarkestDungeon\_windows\win64 directory.'
 }
 $projectRoot = Split-Path -Parent $PSScriptRoot
-$sourceDll = Join-Path $projectRoot 'references\Blindest-Dungeon\Source\Mod\build\ddaccess.dll'
+$sourceDll = Join-Path $projectRoot 'native\bin\ddaccess.dll'
 $buildManifestPath = Join-Path (Split-Path -Parent $sourceDll) 'ddaccess.build.json'
 $targetDll = Join-Path (Resolve-Path -LiteralPath $GameDirectory).Path 'ddaccess.dll'
 if (Get-Process -Name 'Darkest*' -ErrorAction SilentlyContinue) {
@@ -22,7 +22,7 @@ if ($buildManifest.version -ne 1 -or !$buildManifest.nativeSources -or
     (Get-FileHash -LiteralPath $sourceDll -Algorithm SHA256).Hash -ne $buildManifest.sha256) {
     throw 'Compiled DLL does not match its build manifest. Rebuild before deployment.'
 }
-$sourceRoot = [IO.Path]::GetFullPath((Join-Path $projectRoot 'references\Blindest-Dungeon\Source\Mod\src'))
+$sourceRoot = [IO.Path]::GetFullPath((Join-Path $projectRoot 'native\Blindest-Dungeon\Source\Mod\src'))
 $actualSources = @(Get-ChildItem -LiteralPath $sourceRoot -Recurse -File | Where-Object { $_.Extension -in '.cpp', '.h', '.inc' })
 $manifestPaths = @($buildManifest.nativeSources | ForEach-Object { [IO.Path]::GetFullPath((Join-Path $sourceRoot $_.path)).ToLowerInvariant() })
 if ($actualSources.Count -ne $manifestPaths.Count -or @($manifestPaths | Select-Object -Unique).Count -ne $manifestPaths.Count) {
@@ -58,7 +58,7 @@ try {
     throw
 }
 
-$nativeSourceRoot = Join-Path $projectRoot 'references\Blindest-Dungeon\Source\Mod\src'
+$nativeSourceRoot = $sourceRoot
 $sourceFiles = Get-ChildItem -LiteralPath $nativeSourceRoot -Recurse -File |
     Where-Object { $_.Extension -in '.cpp', '.h' } |
     Sort-Object FullName |

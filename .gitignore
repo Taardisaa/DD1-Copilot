@@ -4,8 +4,8 @@ fixtures/captures/**
 runs/**
 !runs/.gitkeep
 
-# Third-party source trees and local deployment backups stay outside a future
-# public repository. Keep only the provenance note for the references folder.
+# Other reference checkouts and local deployment backups remain local.
+# The licensed game bridge is published explicitly under native/.
 references/*
 !references/README.md
 backups/**
@@ -24,8 +24,18 @@ node_modules/
 .npm-cache/
 *.log
 
-# Third-party and locally built executables are published only after a
-# separate provenance and license review.
+# Executables are excluded except for the reviewed native runtime/dependency.
 *.dll
 *.exe
 *.jar
+!native/bin/ddaccess.dll
+!native/bin/DarkestAccess.exe
+!native/bin/prism.dll
+!native/Blindest-Dungeon/Source/Mod/lib/prism/prism.dll
+*.obj
+*.pdb
+*.ilk
+*.sqlite*
+*.db
+*.dmp
+*\[conflicted\]*

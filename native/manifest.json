@@ -1,0 +1,792 @@
+{
+  "version": 1,
+  "upstream": "https://github.com/Vicorin/Blindest-Dungeon",
+  "upstreamBaseCommit": "8b2d11bb48067957a7b1f48dfbe62bf76142e0f4",
+  "licenseCommit": "f9f7dacb403f6e4e5b3d568bf01c2d423e2893b7",
+  "privateSnapshotCommit": "a325110788582cc40a0fad08b8977a8cede40535",
+  "binaries": [
+    {
+      "path": "bin/DarkestAccess.exe",
+      "bytes": 214528,
+      "sha256": "B4CF7B4B92504CB907B63C3DF27345A1B88FE9FED874CF7F7CDCD458A2892FCF"
+    },
+    {
+      "path": "bin/ddaccess.dll",
+      "bytes": 2147840,
+      "sha256": "5B8FC18C17C80E47A7A8136442859ED757D31D9F5DACCD773567ACA1BC8F2241"
+    },
+    {
+      "path": "bin/prism.dll",
+      "bytes": 1180672,
+      "sha256": "CB9712E11AF9EBE96457DBF8F5DAAD4A6C359AE1F59CDF2663282B3A9CC9759C"
+    }
+  ],
+  "nativeSources": [
+    {
+      "path": "bridge\\agentipc.cpp",
+      "sha256": "143B978FD0D4C09D7E8891D81FEAA6D47FB7528036972773F8ADA1F07ECE53AE"
+    },
+    {
+      "path": "core\\axlang_embedded.inc",
+      "sha256": "7955E26749C163A61A9B0284062D02BE7E1C79F04BDDE21D959E4896BF9268D7"
+    },
+    {
+      "path": "core\\axstrings.cpp",
+      "sha256": "A893F0B3630CD52F54024BF24B8EABD0D55A34E2D3BFE96FABBA2E25A8D8817A"
+    },
+    {
+      "path": "core\\axstrings.h",
+      "sha256": "4FC3B77196E1565FA9C654F1C53DD44F71A205DFB33D8AD14582BB0AAB82BD3F"
+    },
+    {
+      "path": "core\\axstrings.inc",
+      "sha256": "F15433ED8F286429F8674958FE02FF45FF93DCC07DE212A020F5836A6CFCCC4D"
+    },
+    {
+      "path": "core\\gameread.cpp",
+      "sha256": "2D5AF108D86C7AD366B5D1AD83A1CFAE7C8C8957B486FB695EC7B644EBABB886"
+    },
+    {
+      "path": "core\\hooks.cpp",
+      "sha256": "5D88D7F214149A6FCF7691A1BD4FB7EFFBF62BF5F8CD297E5727CE569913C8DB"
+    },
+    {
+      "path": "core\\speech.cpp",
+      "sha256": "2E7D5EE685DE50279B77C9E6B50FFD301D9FC0F533497DFA5FA55B3868031066"
+    },
+    {
+      "path": "core\\subtitles.cpp",
+      "sha256": "EB160D5F4C31E0309D32D1E24F018CF8C1E88FCF7E800919872BA78F17A75CC3"
+    },
+    {
+      "path": "dlc\\butchers_circus\\banner.cpp",
+      "sha256": "D089DC0229FF6FA99B811257FA24E1C9740ECDEAA84037DB5AA802E15CABF30B"
+    },
+    {
+      "path": "dlc\\butchers_circus\\dueling.cpp",
+      "sha256": "46C3F91BE9AFBEDDBB207C7A9589853BAE19E2C6CAFBF16B801A35AC8CADB702"
+    },
+    {
+      "path": "dlc\\butchers_circus\\matchresults.cpp",
+      "sha256": "398CF202C93DC55463AB88A9640B619F91F80C8B6311619A1FAF6A846FB4979A"
+    },
+    {
+      "path": "dlc\\butchers_circus\\pit.cpp",
+      "sha256": "EB380154E22A82115F06E417D5F713A3C105EF3798651A542D7CA47395621CE5"
+    },
+    {
+      "path": "dlc\\butchers_circus\\prizebox.cpp",
+      "sha256": "21EEEFF76EAAB60BFB1425D1BBDD5CA62C3027B3F5C8D0821F0ADB24CCF2E6FB"
+    },
+    {
+      "path": "dlc\\butchers_circus\\rankings.cpp",
+      "sha256": "C498A6078E15993263B248D1EFA9C7B3C4FA496813FC7F55932319661AF32B64"
+    },
+    {
+      "path": "dlc\\butchers_circus\\ring.cpp",
+      "sha256": "1980D31EB5EAD9AE43626FB99FF2BCF11CECF0E1560CCD196133592DC25125DC"
+    },
+    {
+      "path": "dlc\\color_of_madness\\wave.cpp",
+      "sha256": "EA3B2D1F30B126BC2C829A67BF11636DFA00DDA570B12428362B39ACD9609D80"
+    },
+    {
+      "path": "dllmain.cpp",
+      "sha256": "9B6A3DCB30C5C3261898DA28D98F61491A94164A0FB53CA872A3CF8F9E6D605C"
+    },
+    {
+      "path": "frontend\\dialog.cpp",
+      "sha256": "306DD40F16D4E9FEB90404D370C75D7DA39C6708F0E98187005C564FB23B881E"
+    },
+    {
+      "path": "frontend\\display.cpp",
+      "sha256": "208976F33165D23D4F27F5B129086A3D346D43A7416CDB313C5236F50987B979"
+    },
+    {
+      "path": "frontend\\loading.cpp",
+      "sha256": "0D8D0E1D0D703474A5DA486E1CD0BF44B0E413F953018F82FA91A30CA30D2CA2"
+    },
+    {
+      "path": "frontend\\naming.cpp",
+      "sha256": "D3759ACC15ED7BCFD038FC38012C9D4D1544B4DD3F081FC1A316A17DF64BE2B0"
+    },
+    {
+      "path": "frontend\\options.cpp",
+      "sha256": "DE5CA0E0C6114F0C4A90E807C8CC341E7FB4B0516472A63578CCFB25EE209B8D"
+    },
+    {
+      "path": "frontend\\pause.cpp",
+      "sha256": "A5637860B548D72D30A9651E701177BDB5763919D04990402E05743860C4D579"
+    },
+    {
+      "path": "frontend\\sharedui.cpp",
+      "sha256": "E54EF51DB6A92D6269EDBDD764365D91F2B168D992E9343D666BD06505A4F3AE"
+    },
+    {
+      "path": "frontend\\tutorial.cpp",
+      "sha256": "C9A6F12599609956F754810C1E5E1FB1FDB587C334681DBB7EFA0159FEC9CFE7"
+    },
+    {
+      "path": "game\\gamebuild.cpp",
+      "sha256": "4C8A412597D3A4D6DDF3643E11D41A5B64679AD7BE490833132705CCC71FD7F1"
+    },
+    {
+      "path": "game\\offsets.h",
+      "sha256": "A69CA6ED0226AFDD48E0494FE30E11E5A3071C9BA9A92DF25079825B0D8F4FF1"
+    },
+    {
+      "path": "input\\layout.cpp",
+      "sha256": "CC8AEC595A467ABD530C6D609AF2D65CD961B28A486D7A301404EE762C7E58D7"
+    },
+    {
+      "path": "input\\synth.cpp",
+      "sha256": "7EAA62CA071BE0BD410B8B985126F68129F9813C703CECA2F37C845570A8618B"
+    },
+    {
+      "path": "internal.h",
+      "sha256": "0DB840B21E504C49AA94B5FDA1BC2B4D781268A82DE0AFC24B98AEE6EAD6F18D"
+    },
+    {
+      "path": "raid\\actionbar.cpp",
+      "sha256": "FEA69FB92AB71EBDC30137BA8B40B1491DC75DC1A29BA3B7C434CB4B8836A7B4"
+    },
+    {
+      "path": "raid\\camp.cpp",
+      "sha256": "9719629AFD06A68EC344BA4F41B1A518EC08D1D15FF05155617DB9DE1FC07FF1"
+    },
+    {
+      "path": "raid\\combattext.cpp",
+      "sha256": "F52DB7D0F3C2FB7B238AB69921903EAC96798C74473E6D1B8CDF194287C7335E"
+    },
+    {
+      "path": "raid\\dungeonview.cpp",
+      "sha256": "EA18ED94651A6BD9C5EF491BEC73F7F944C80180C1057B8593FED7FD42916FC2"
+    },
+    {
+      "path": "raid\\eventscroll.cpp",
+      "sha256": "1490B297D6DE3E145A40352605BB16D774910C49ABFEFB012CED77604990D29E"
+    },
+    {
+      "path": "raid\\inventory.cpp",
+      "sha256": "26C0889E39A41025BF5A08E900E2DFDD17B2E3FE6B266F5A79CD0956E86C699C"
+    },
+    {
+      "path": "raid\\light.cpp",
+      "sha256": "58E7D25001C1C912C0FADACE390B27334B7F2BC04372FEDDC046D87D860A2FA1"
+    },
+    {
+      "path": "raid\\loot.cpp",
+      "sha256": "1DCF93CA9E3A22B8E8723F11F6C48B3E09193BB4F83595DCBE77187F63334C05"
+    },
+    {
+      "path": "raid\\quest.cpp",
+      "sha256": "04FD1FA987451AB240DC713939C309E6B8C50815E0F71DB10AC00361DCCC97FB"
+    },
+    {
+      "path": "raid\\raidmap.cpp",
+      "sha256": "8FBD74F01B0535EE16255CE8A80DE62309C8FCA4DD553844B4DE7A37CF6A023B"
+    },
+    {
+      "path": "raid\\resting.cpp",
+      "sha256": "4E811D66755DDBC7E43E6DB605B339392F180076A86E877F5D511777A8938808"
+    },
+    {
+      "path": "raid\\results.cpp",
+      "sha256": "5D784C8593A99CDDCEC7677BB07036BA5ECB2B6EC92F9CA9C97FBE0489BC0D91"
+    },
+    {
+      "path": "settings\\keymap.cpp",
+      "sha256": "58C865400941E8F42747BBF7EE88200DEB81F3554F484183F707485703806F7B"
+    },
+    {
+      "path": "settings\\modmenu.cpp",
+      "sha256": "C4EB47EAC21C3B117B1A66B152E2FAF940D5E2CD1C25566B623D87A38CB8D2E4"
+    },
+    {
+      "path": "sheet\\charsheet.cpp",
+      "sha256": "CC88F9669A0AEC644CD837343879393113FEE55273108C88B81B52E8973C8C0E"
+    },
+    {
+      "path": "sheet\\composers.cpp",
+      "sha256": "4D89CAC2D063E4385F47BF51A2525689582B21E8BA5C86DDC10589EAC6B91C72"
+    },
+    {
+      "path": "town\\agent_equipment.cpp",
+      "sha256": "4710F1716E04F58319BE0843FD0DB21F8C04DA00077C26D8E1F0D589C0128D49"
+    },
+    {
+      "path": "town\\barks.cpp",
+      "sha256": "60417ED1083244CAB96E1E1521F4D1C07F704EE0D87A7420C2ADDEF936961766"
+    },
+    {
+      "path": "town\\buildings.cpp",
+      "sha256": "43901EDCCB8C2C7ACA5F6414CB1855B10CDFEBACEEB06C9378E8A6152AAD714C"
+    },
+    {
+      "path": "town\\districts.cpp",
+      "sha256": "B9C6BB993FF9938C032FD8C0E83C3BF6C6C594987B40A6BDA4713D97FF9D68B9"
+    },
+    {
+      "path": "town\\embark.cpp",
+      "sha256": "E62FEF050E6D67E87B9D5085958AA9503302F7FF3240BD36EB2E6C17B388D7E2"
+    },
+    {
+      "path": "town\\estate.cpp",
+      "sha256": "84C81E9479ECB3DFBA25360078D503C204D909C6FF50709E2BD8A67C322C807B"
+    },
+    {
+      "path": "town\\events.cpp",
+      "sha256": "761326F5A29FD24A543C9A399406462055087890F857AEC562D3774A7C8BA1C8"
+    },
+    {
+      "path": "town\\exchange.cpp",
+      "sha256": "124D00E8D8836D394BD27709020280AA119C1D936C6C033140BCD16F2331F12D"
+    },
+    {
+      "path": "town\\map.cpp",
+      "sha256": "92A576BCCD30E5DCBAEE96BC510CCAD15651C87DE8B4146BF06CC0211FEEC841"
+    },
+    {
+      "path": "town\\party.cpp",
+      "sha256": "21770C051E85F47AA9B8F6D899CDAC696069A9995F216F0487A935579190A76A"
+    },
+    {
+      "path": "town\\provision.cpp",
+      "sha256": "EF770AC32C7E243AFE1A2F62B8BFDC52E907E4394FF6F4F616B5138E813498E7"
+    },
+    {
+      "path": "town\\trinkets.cpp",
+      "sha256": "B04249CA3096C23B10C0CB2D672DB38CE2FD6D3DF406D970B2D913727F67B924"
+    }
+  ],
+  "files": [
+    {
+      "path": "bin/DarkestAccess.exe",
+      "bytes": 214528,
+      "sha256": "B4CF7B4B92504CB907B63C3DF27345A1B88FE9FED874CF7F7CDCD458A2892FCF"
+    },
+    {
+      "path": "bin/DD1-THIRD-PARTY-NOTICES.txt",
+      "bytes": 97533,
+      "sha256": "61730D8BC5331DD3FCDEA86687C32F407E7E9044BD20FC4BE84205FCF943F411"
+    },
+    {
+      "path": "bin/ddaccess.build.json",
+      "bytes": 10774,
+      "sha256": "C7723AEC21D88D260273E3F4CC3B63D6658B1758DD38CC1AF795347EDB2302BD"
+    },
+    {
+      "path": "bin/ddaccess.dll",
+      "bytes": 2147840,
+      "sha256": "5B8FC18C17C80E47A7A8136442859ED757D31D9F5DACCD773567ACA1BC8F2241"
+    },
+    {
+      "path": "bin/prism.dll",
+      "bytes": 1180672,
+      "sha256": "CB9712E11AF9EBE96457DBF8F5DAAD4A6C359AE1F59CDF2663282B3A9CC9759C"
+    },
+    {
+      "path": "Blindest-Dungeon/LICENSE",
+      "bytes": 1064,
+      "sha256": "E71ADDBC5665E34A7AD24D1C8C4F5756F8D2D3D1EF7072768F42523DF92E3C28"
+    },
+    {
+      "path": "Blindest-Dungeon/README.md",
+      "bytes": 22783,
+      "sha256": "4D0C6BD16BFFD73C2B0BF1F1CA54362CFAE529AF6C08FDD3682610D367521B15"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/.gitignore",
+      "bytes": 1394,
+      "sha256": "E1FA9A858F9CA8762E73F1A5C3105ADC3B2BC7C823596D7CEF293AA361F7E035"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/installer/build.ps1",
+      "bytes": 2077,
+      "sha256": "C2603EF0A5655F7341AB4F30D3FB41F98C2C7CD069B0F53DB29FD1AED044624A"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/installer/installer.cpp",
+      "bytes": 35898,
+      "sha256": "3C43F63691C31392CDF14B6EF35686B2B0FB315126E05542B8BCEC9AC5C2079E"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/launcher/build.ps1",
+      "bytes": 3234,
+      "sha256": "F0AEEE89194D79021AC9455B21FE8E49F14A8C9F929EA885A51B67C141793DAE"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/launcher/launcher.cpp",
+      "bytes": 19549,
+      "sha256": "33A8FF14F3AE76F75A56840280B57EE559CC495BA4431646EA8FF77C0787A4E1"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/build.ps1",
+      "bytes": 6981,
+      "sha256": "E7630A588BCD79CCC6EC6C5A77DD664B35362500145460379D69D4927ACA2B67"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/lang/brazilian.txt",
+      "bytes": 65325,
+      "sha256": "CE3C20333019FB670457E2B768085ED39C378530A1C6D43B3F0947DBA3F3F81B"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/lang/czech.txt",
+      "bytes": 64675,
+      "sha256": "B2ADDFC98EA44763295C5F6B3C45CB94BEAC1BDCB73BC18FCE4C20E0FF1A82E1"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/lang/english.txt",
+      "bytes": 59141,
+      "sha256": "9DF07D727B0BA5C578D52700A6CFA4C813332389D2DA9181C0E492704D97BFEE"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/lang/french.txt",
+      "bytes": 65777,
+      "sha256": "C51D79BEBA77D257A825E004A59DD0354A756304BC64681C5F45AD2D86981E86"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/lang/german.txt",
+      "bytes": 64359,
+      "sha256": "76ABE9FD668A2AA76EEC2FC2EBF1FEB278C7017895742B88C852D3A34DA7E61A"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/lang/italian.txt",
+      "bytes": 66451,
+      "sha256": "436630EDB75C21E4F90B8FEDC88C6767736C183A1769A57BF8874F10F5F95C36"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/lang/japanese.txt",
+      "bytes": 78220,
+      "sha256": "07FB78ED09DE58C61AD578CCC69E7633E4D2377320B5B2C7821709A71E163EB0"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/lang/koreana.txt",
+      "bytes": 70056,
+      "sha256": "1CAF461A4AF824202FEC6002CE43C2FA46E5852B8EA3DE1EC5E2D872D877396E"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/lang/polish.txt",
+      "bytes": 65309,
+      "sha256": "2C83316F95FAD3394E80B89E26013984F970A64735A63E49753CDDAA6112D7EF"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/lang/README.txt",
+      "bytes": 2702,
+      "sha256": "07745068D31925D65DFD27B4BBC6A5AF50757BB5B00DAC75E6B4FCFEC26003B0"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/lang/russian.txt",
+      "bytes": 86986,
+      "sha256": "0227AB5CF98BF879B80E22D7C37990909D0D8D02D7109E3D3757CCA196B5DDEF"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/lang/schinese.txt",
+      "bytes": 60668,
+      "sha256": "AE66573A3BC0FE1258F79D1177811DB99DF121E97211FA2BAB146C703451A8A8"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/lang/spanish.txt",
+      "bytes": 65296,
+      "sha256": "3A5B96DD8FEC37FE2E07B76A7442AA0755389D6E937DC1B2042E75A086C50FC1"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/lib/prism/LICENSES/concurrentqueue/LICENSE.md",
+      "bytes": 3328,
+      "sha256": "A0F53FE6ABD691D725DD9478CD906E9010C80F06C3DE3F83F74576E574D5A3D4"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/lib/prism/LICENSES/djinni/LICENSE",
+      "bytes": 11560,
+      "sha256": "3DDF9BE5C28FE27DAD143A5DC76EEA25222AD1DD68934A047064E56ED2FA40C5"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/lib/prism/LICENSES/dr_wav/LICENSE",
+      "bytes": 2645,
+      "sha256": "A13603628866863F196C0201891A6DCC8062481E83B5D686F34CF9E45CEEC899"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/lib/prism/LICENSES/fmt/LICENSE",
+      "bytes": 1114,
+      "sha256": "E53B24254A17F6ACDAF967557C287DCA7E920B22CC6290F6A84D57C34D942A6E"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/lib/prism/LICENSES/highway/LICENSE",
+      "bytes": 21155,
+      "sha256": "D208152E2777FFD0126EACC1BD21C0320D69E4E6B622D21A2A12A47E8EF73763"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/lib/prism/LICENSES/moderncom/AUTHORS.md",
+      "bytes": 46,
+      "sha256": "373AA5788D62A48B205B076A3CF966116960EEE22AEEF8146EA28A5A347C7D4B"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/lib/prism/LICENSES/moderncom/LICENSE",
+      "bytes": 1116,
+      "sha256": "46BDC264E0055AC5E138A64CC7376B3F77B94E11256C43B6A19CF5EBD7006AC7"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/lib/prism/LICENSES/nvdaController/lgpl-2.1.txt",
+      "bytes": 26141,
+      "sha256": "30DB0E56AB6ACAE4E198D348D348935D60A9DB468420339E922E1720B34A4B9F"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/lib/prism/LICENSES/nvgt/LICENSE.md",
+      "bytes": 914,
+      "sha256": "C3F9771CADDA97D53E0A1CC22565D5F48502968E863AB25EA77E46E0E505B215"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/lib/prism/LICENSES/prism/mpl-2.0.txt",
+      "bytes": 15333,
+      "sha256": "6AC0AFBA190F0AA30F9DE97E8AE7AC5A1A6B7C3DF42DBED92C13A096EFCFA505"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/lib/prism/LICENSES/simdutf/apache-2.0.txt",
+      "bytes": 10351,
+      "sha256": "850A7C05A1F9B8A354186D0BE102432EF7BB9FEC1B86A20914ABF933CDCBAA91"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/lib/prism/NOTICE",
+      "bytes": 1885,
+      "sha256": "F545FA86ED196E8AD4CC0A1B420621DCB101696CB8940177240AC8105FDDB6CE"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/lib/prism/prism_version.h",
+      "bytes": 327,
+      "sha256": "821311C0A58304E91DE14B68ECB0FC81C008C57B296CFAE4310CB1E927B7198E"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/lib/prism/prism.dll",
+      "bytes": 1180672,
+      "sha256": "CB9712E11AF9EBE96457DBF8F5DAAD4A6C359AE1F59CDF2663282B3A9CC9759C"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/lib/prism/prism.h",
+      "bytes": 21251,
+      "sha256": "817416441ABCF29CBD691041CDB3CDF7B5F4E2BD1C3D359379D35578DE64E0AB"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/lib/prism/prism.lib",
+      "bytes": 15442,
+      "sha256": "69913A3EF251E343FAA5CC90C958B79EEF0E7C05CC88DDD29A2FC195F2BBAC02"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/bridge/agentipc.cpp",
+      "bytes": 43590,
+      "sha256": "143B978FD0D4C09D7E8891D81FEAA6D47FB7528036972773F8ADA1F07ECE53AE"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/core/axlang_embedded.inc",
+      "bytes": 2643032,
+      "sha256": "7955E26749C163A61A9B0284062D02BE7E1C79F04BDDE21D959E4896BF9268D7"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/core/axstrings.cpp",
+      "bytes": 5403,
+      "sha256": "A893F0B3630CD52F54024BF24B8EABD0D55A34E2D3BFE96FABBA2E25A8D8817A"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/core/axstrings.h",
+      "bytes": 383,
+      "sha256": "4FC3B77196E1565FA9C654F1C53DD44F71A205DFB33D8AD14582BB0AAB82BD3F"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/core/axstrings.inc",
+      "bytes": 75204,
+      "sha256": "F15433ED8F286429F8674958FE02FF45FF93DCC07DE212A020F5836A6CFCCC4D"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/core/gameread.cpp",
+      "bytes": 7459,
+      "sha256": "2D5AF108D86C7AD366B5D1AD83A1CFAE7C8C8957B486FB695EC7B644EBABB886"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/core/hooks.cpp",
+      "bytes": 26662,
+      "sha256": "5D88D7F214149A6FCF7691A1BD4FB7EFFBF62BF5F8CD297E5727CE569913C8DB"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/core/speech.cpp",
+      "bytes": 33139,
+      "sha256": "2E7D5EE685DE50279B77C9E6B50FFD301D9FC0F533497DFA5FA55B3868031066"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/core/subtitles.cpp",
+      "bytes": 1978,
+      "sha256": "EB160D5F4C31E0309D32D1E24F018CF8C1E88FCF7E800919872BA78F17A75CC3"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/dlc/butchers_circus/banner.cpp",
+      "bytes": 43317,
+      "sha256": "D089DC0229FF6FA99B811257FA24E1C9740ECDEAA84037DB5AA802E15CABF30B"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/dlc/butchers_circus/dueling.cpp",
+      "bytes": 43150,
+      "sha256": "46C3F91BE9AFBEDDBB207C7A9589853BAE19E2C6CAFBF16B801A35AC8CADB702"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/dlc/butchers_circus/matchresults.cpp",
+      "bytes": 22058,
+      "sha256": "398CF202C93DC55463AB88A9640B619F91F80C8B6311619A1FAF6A846FB4979A"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/dlc/butchers_circus/pit.cpp",
+      "bytes": 17197,
+      "sha256": "EB380154E22A82115F06E417D5F713A3C105EF3798651A542D7CA47395621CE5"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/dlc/butchers_circus/prizebox.cpp",
+      "bytes": 30797,
+      "sha256": "21EEEFF76EAAB60BFB1425D1BBDD5CA62C3027B3F5C8D0821F0ADB24CCF2E6FB"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/dlc/butchers_circus/rankings.cpp",
+      "bytes": 35892,
+      "sha256": "C498A6078E15993263B248D1EFA9C7B3C4FA496813FC7F55932319661AF32B64"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/dlc/butchers_circus/ring.cpp",
+      "bytes": 62802,
+      "sha256": "1980D31EB5EAD9AE43626FB99FF2BCF11CECF0E1560CCD196133592DC25125DC"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/dlc/color_of_madness/wave.cpp",
+      "bytes": 20466,
+      "sha256": "EA3B2D1F30B126BC2C829A67BF11636DFA00DDA570B12428362B39ACD9609D80"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/dllmain.cpp",
+      "bytes": 44309,
+      "sha256": "9B6A3DCB30C5C3261898DA28D98F61491A94164A0FB53CA872A3CF8F9E6D605C"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/frontend/dialog.cpp",
+      "bytes": 21452,
+      "sha256": "306DD40F16D4E9FEB90404D370C75D7DA39C6708F0E98187005C564FB23B881E"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/frontend/display.cpp",
+      "bytes": 69717,
+      "sha256": "208976F33165D23D4F27F5B129086A3D346D43A7416CDB313C5236F50987B979"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/frontend/loading.cpp",
+      "bytes": 7395,
+      "sha256": "0D8D0E1D0D703474A5DA486E1CD0BF44B0E413F953018F82FA91A30CA30D2CA2"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/frontend/naming.cpp",
+      "bytes": 3731,
+      "sha256": "D3759ACC15ED7BCFD038FC38012C9D4D1544B4DD3F081FC1A316A17DF64BE2B0"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/frontend/options.cpp",
+      "bytes": 27075,
+      "sha256": "DE5CA0E0C6114F0C4A90E807C8CC341E7FB4B0516472A63578CCFB25EE209B8D"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/frontend/pause.cpp",
+      "bytes": 4201,
+      "sha256": "A5637860B548D72D30A9651E701177BDB5763919D04990402E05743860C4D579"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/frontend/sharedui.cpp",
+      "bytes": 41788,
+      "sha256": "E54EF51DB6A92D6269EDBDD764365D91F2B168D992E9343D666BD06505A4F3AE"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/frontend/tutorial.cpp",
+      "bytes": 7584,
+      "sha256": "C9A6F12599609956F754810C1E5E1FB1FDB587C334681DBB7EFA0159FEC9CFE7"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/game/gamebuild.cpp",
+      "bytes": 1258,
+      "sha256": "4C8A412597D3A4D6DDF3643E11D41A5B64679AD7BE490833132705CCC71FD7F1"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/game/offsets.h",
+      "bytes": 56943,
+      "sha256": "A69CA6ED0226AFDD48E0494FE30E11E5A3071C9BA9A92DF25079825B0D8F4FF1"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/input/layout.cpp",
+      "bytes": 5720,
+      "sha256": "CC8AEC595A467ABD530C6D609AF2D65CD961B28A486D7A301404EE762C7E58D7"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/input/synth.cpp",
+      "bytes": 30312,
+      "sha256": "7EAA62CA071BE0BD410B8B985126F68129F9813C703CECA2F37C845570A8618B"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/internal.h",
+      "bytes": 85350,
+      "sha256": "0DB840B21E504C49AA94B5FDA1BC2B4D781268A82DE0AFC24B98AEE6EAD6F18D"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/raid/actionbar.cpp",
+      "bytes": 171701,
+      "sha256": "FEA69FB92AB71EBDC30137BA8B40B1491DC75DC1A29BA3B7C434CB4B8836A7B4"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/raid/camp.cpp",
+      "bytes": 37670,
+      "sha256": "9719629AFD06A68EC344BA4F41B1A518EC08D1D15FF05155617DB9DE1FC07FF1"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/raid/combattext.cpp",
+      "bytes": 45157,
+      "sha256": "F52DB7D0F3C2FB7B238AB69921903EAC96798C74473E6D1B8CDF194287C7335E"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/raid/dungeonview.cpp",
+      "bytes": 125365,
+      "sha256": "EA18ED94651A6BD9C5EF491BEC73F7F944C80180C1057B8593FED7FD42916FC2"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/raid/eventscroll.cpp",
+      "bytes": 42419,
+      "sha256": "1490B297D6DE3E145A40352605BB16D774910C49ABFEFB012CED77604990D29E"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/raid/inventory.cpp",
+      "bytes": 54686,
+      "sha256": "26C0889E39A41025BF5A08E900E2DFDD17B2E3FE6B266F5A79CD0956E86C699C"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/raid/light.cpp",
+      "bytes": 26997,
+      "sha256": "58E7D25001C1C912C0FADACE390B27334B7F2BC04372FEDDC046D87D860A2FA1"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/raid/loot.cpp",
+      "bytes": 12511,
+      "sha256": "1DCF93CA9E3A22B8E8723F11F6C48B3E09193BB4F83595DCBE77187F63334C05"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/raid/quest.cpp",
+      "bytes": 43123,
+      "sha256": "04FD1FA987451AB240DC713939C309E6B8C50815E0F71DB10AC00361DCCC97FB"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/raid/raidmap.cpp",
+      "bytes": 100879,
+      "sha256": "8FBD74F01B0535EE16255CE8A80DE62309C8FCA4DD553844B4DE7A37CF6A023B"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/raid/resting.cpp",
+      "bytes": 4001,
+      "sha256": "4E811D66755DDBC7E43E6DB605B339392F180076A86E877F5D511777A8938808"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/raid/results.cpp",
+      "bytes": 43276,
+      "sha256": "5D784C8593A99CDDCEC7677BB07036BA5ECB2B6EC92F9CA9C97FBE0489BC0D91"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/settings/keymap.cpp",
+      "bytes": 22111,
+      "sha256": "58C865400941E8F42747BBF7EE88200DEB81F3554F484183F707485703806F7B"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/settings/modmenu.cpp",
+      "bytes": 24351,
+      "sha256": "C4EB47EAC21C3B117B1A66B152E2FAF940D5E2CD1C25566B623D87A38CB8D2E4"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/sheet/charsheet.cpp",
+      "bytes": 70842,
+      "sha256": "CC88F9669A0AEC644CD837343879393113FEE55273108C88B81B52E8973C8C0E"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/sheet/composers.cpp",
+      "bytes": 128379,
+      "sha256": "4D89CAC2D063E4385F47BF51A2525689582B21E8BA5C86DDC10589EAC6B91C72"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/town/agent_equipment.cpp",
+      "bytes": 8824,
+      "sha256": "4710F1716E04F58319BE0843FD0DB21F8C04DA00077C26D8E1F0D589C0128D49"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/town/barks.cpp",
+      "bytes": 10342,
+      "sha256": "60417ED1083244CAB96E1E1521F4D1C07F704EE0D87A7420C2ADDEF936961766"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/town/buildings.cpp",
+      "bytes": 332798,
+      "sha256": "43901EDCCB8C2C7ACA5F6414CB1855B10CDFEBACEEB06C9378E8A6152AAD714C"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/town/districts.cpp",
+      "bytes": 27021,
+      "sha256": "B9C6BB993FF9938C032FD8C0E83C3BF6C6C594987B40A6BDA4713D97FF9D68B9"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/town/embark.cpp",
+      "bytes": 54692,
+      "sha256": "E62FEF050E6D67E87B9D5085958AA9503302F7FF3240BD36EB2E6C17B388D7E2"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/town/estate.cpp",
+      "bytes": 46468,
+      "sha256": "84C81E9479ECB3DFBA25360078D503C204D909C6FF50709E2BD8A67C322C807B"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/town/events.cpp",
+      "bytes": 42923,
+      "sha256": "761326F5A29FD24A543C9A399406462055087890F857AEC562D3774A7C8BA1C8"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/town/exchange.cpp",
+      "bytes": 23111,
+      "sha256": "124D00E8D8836D394BD27709020280AA119C1D936C6C033140BCD16F2331F12D"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/town/map.cpp",
+      "bytes": 37751,
+      "sha256": "92A576BCCD30E5DCBAEE96BC510CCAD15651C87DE8B4146BF06CC0211FEEC841"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/town/party.cpp",
+      "bytes": 97711,
+      "sha256": "21770C051E85F47AA9B8F6D899CDAC696069A9995F216F0487A935579190A76A"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/town/provision.cpp",
+      "bytes": 45898,
+      "sha256": "EF770AC32C7E243AFE1A2F62B8BFDC52E907E4394FF6F4F616B5138E813498E7"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/Mod/src/town/trinkets.cpp",
+      "bytes": 55851,
+      "sha256": "B04249CA3096C23B10C0CB2D672DB38CE2FD6D3DF406D970B2D913727F67B924"
+    },
+    {
+      "path": "Blindest-Dungeon/Source/shared/gamedir.h",
+      "bytes": 6335,
+      "sha256": "A31E4DA9606EBEC7650789AB83E66D7AD9FDEFB42E3F6529F12E6FB33A89F8E2"
+    },
+    {
+      "path": "prism-source-v0.18.2.tar.gz",
+      "bytes": 2288172,
+      "sha256": "4DEF01A5767084B14FEC3030CB4E8C47A5C5C1C346BEF6CBB24C462303D6E532"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1231,
+      "sha256": "24AF83446C71226698F9CB496D8052ACD6DF110109D07DC1A82E1CEAAF81D190"
+    }
+  ],
+  "prism": {
+    "upstream": "https://github.com/ethindp/prism",
+    "version": "0.18.2",
+    "license": "MPL-2.0",
+    "officialRelease": "https://github.com/ethindp/prism/releases/tag/v0.18.2",
+    "officialAssetSha256": "31C02E3EF2260B4D3B11FB00132F8EB12BC147B5FB17031B580670B117BA7D23",
+    "sourceArchive": "prism-source-v0.18.2.tar.gz"
+  }
+}

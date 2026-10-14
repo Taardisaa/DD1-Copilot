@@ -2,6 +2,8 @@
 
 Requires Windows, Node.js 24+, and a separately deployed compatible DD1 bridge DLL. The plugin carries its compiled MCP runtime and production dependencies. It does not carry the game, DLL, saves or campaign records.
 
+The complete public DD1-Copilot repository now includes the licensed modified native source and prebuilt bridge under `native/`. For first installation run `scripts/install-native.ps1 -GameDirectory <your win64 directory>` with the game closed; `-CheckOnly` previews the target and verifies the package without copying. `scripts/build-native.ps1` rebuilds the DLL and launcher without deploying. Preserve the installed third-party notices.
+
 1. From the DD1-Copilot checkout, run `npm ci` and `npm run plugin:package`.
 2. Bind the intended save and game installation using `scripts/configure-plugin.ps1`. Existing project setup can be imported with `-FromProject`; use `-CheckOnly` to preview without writing configuration.
 3. Register/install with `scripts/install-plugin.ps1`. Refresh or restart Codex, then use a new chat if the current tool list has not changed.

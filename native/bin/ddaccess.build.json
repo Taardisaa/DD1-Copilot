@@ -1,0 +1,315 @@
+{
+  "version": 1,
+  "builtAt": "2026-10-15T00:41:03.5171301+08:00",
+  "sha256": "5B8FC18C17C80E47A7A8136442859ED757D31D9F5DACCD773567ACA1BC8F2241",
+  "nativeSources": [
+    {
+      "path": "bridge\\agentipc.cpp",
+      "sha256": "143B978FD0D4C09D7E8891D81FEAA6D47FB7528036972773F8ADA1F07ECE53AE"
+    },
+    {
+      "path": "core\\axlang_embedded.inc",
+      "sha256": "7955E26749C163A61A9B0284062D02BE7E1C79F04BDDE21D959E4896BF9268D7"
+    },
+    {
+      "path": "core\\axstrings.cpp",
+      "sha256": "A893F0B3630CD52F54024BF24B8EABD0D55A34E2D3BFE96FABBA2E25A8D8817A"
+    },
+    {
+      "path": "core\\axstrings.h",
+      "sha256": "4FC3B77196E1565FA9C654F1C53DD44F71A205DFB33D8AD14582BB0AAB82BD3F"
+    },
+    {
+      "path": "core\\axstrings.inc",
+      "sha256": "F15433ED8F286429F8674958FE02FF45FF93DCC07DE212A020F5836A6CFCCC4D"
+    },
+    {
+      "path": "core\\gameread.cpp",
+      "sha256": "2D5AF108D86C7AD366B5D1AD83A1CFAE7C8C8957B486FB695EC7B644EBABB886"
+    },
+    {
+      "path": "core\\hooks.cpp",
+      "sha256": "5D88D7F214149A6FCF7691A1BD4FB7EFFBF62BF5F8CD297E5727CE569913C8DB"
+    },
+    {
+      "path": "core\\speech.cpp",
+      "sha256": "2E7D5EE685DE50279B77C9E6B50FFD301D9FC0F533497DFA5FA55B3868031066"
+    },
+    {
+      "path": "core\\subtitles.cpp",
+      "sha256": "EB160D5F4C31E0309D32D1E24F018CF8C1E88FCF7E800919872BA78F17A75CC3"
+    },
+    {
+      "path": "dlc\\butchers_circus\\banner.cpp",
+      "sha256": "D089DC0229FF6FA99B811257FA24E1C9740ECDEAA84037DB5AA802E15CABF30B"
+    },
+    {
+      "path": "dlc\\butchers_circus\\dueling.cpp",
+      "sha256": "46C3F91BE9AFBEDDBB207C7A9589853BAE19E2C6CAFBF16B801A35AC8CADB702"
+    },
+    {
+      "path": "dlc\\butchers_circus\\matchresults.cpp",
+      "sha256": "398CF202C93DC55463AB88A9640B619F91F80C8B6311619A1FAF6A846FB4979A"
+    },
+    {
+      "path": "dlc\\butchers_circus\\pit.cpp",
+      "sha256": "EB380154E22A82115F06E417D5F713A3C105EF3798651A542D7CA47395621CE5"
+    },
+    {
+      "path": "dlc\\butchers_circus\\prizebox.cpp",
+      "sha256": "21EEEFF76EAAB60BFB1425D1BBDD5CA62C3027B3F5C8D0821F0ADB24CCF2E6FB"
+    },
+    {
+      "path": "dlc\\butchers_circus\\rankings.cpp",
+      "sha256": "C498A6078E15993263B248D1EFA9C7B3C4FA496813FC7F55932319661AF32B64"
+    },
+    {
+      "path": "dlc\\butchers_circus\\ring.cpp",
+      "sha256": "1980D31EB5EAD9AE43626FB99FF2BCF11CECF0E1560CCD196133592DC25125DC"
+    },
+    {
+      "path": "dlc\\color_of_madness\\wave.cpp",
+      "sha256": "EA3B2D1F30B126BC2C829A67BF11636DFA00DDA570B12428362B39ACD9609D80"
+    },
+    {
+      "path": "dllmain.cpp",
+      "sha256": "9B6A3DCB30C5C3261898DA28D98F61491A94164A0FB53CA872A3CF8F9E6D605C"
+    },
+    {
+      "path": "frontend\\dialog.cpp",
+      "sha256": "306DD40F16D4E9FEB90404D370C75D7DA39C6708F0E98187005C564FB23B881E"
+    },
+    {
+      "path": "frontend\\display.cpp",
+      "sha256": "208976F33165D23D4F27F5B129086A3D346D43A7416CDB313C5236F50987B979"
+    },
+    {
+      "path": "frontend\\loading.cpp",
+      "sha256": "0D8D0E1D0D703474A5DA486E1CD0BF44B0E413F953018F82FA91A30CA30D2CA2"
+    },
+    {
+      "path": "frontend\\naming.cpp",
+      "sha256": "D3759ACC15ED7BCFD038FC38012C9D4D1544B4DD3F081FC1A316A17DF64BE2B0"
+    },
+    {
+      "path": "frontend\\options.cpp",
+      "sha256": "DE5CA0E0C6114F0C4A90E807C8CC341E7FB4B0516472A63578CCFB25EE209B8D"
+    },
+    {
+      "path": "frontend\\pause.cpp",
+      "sha256": "A5637860B548D72D30A9651E701177BDB5763919D04990402E05743860C4D579"
+    },
+    {
+      "path": "frontend\\sharedui.cpp",
+      "sha256": "E54EF51DB6A92D6269EDBDD764365D91F2B168D992E9343D666BD06505A4F3AE"
+    },
+    {
+      "path": "frontend\\tutorial.cpp",
+      "sha256": "C9A6F12599609956F754810C1E5E1FB1FDB587C334681DBB7EFA0159FEC9CFE7"
+    },
+    {
+      "path": "game\\gamebuild.cpp",
+      "sha256": "4C8A412597D3A4D6DDF3643E11D41A5B64679AD7BE490833132705CCC71FD7F1"
+    },
+    {
+      "path": "game\\offsets.h",
+      "sha256": "A69CA6ED0226AFDD48E0494FE30E11E5A3071C9BA9A92DF25079825B0D8F4FF1"
+    },
+    {
+      "path": "input\\layout.cpp",
+      "sha256": "CC8AEC595A467ABD530C6D609AF2D65CD961B28A486D7A301404EE762C7E58D7"
+    },
+    {
+      "path": "input\\synth.cpp",
+      "sha256": "7EAA62CA071BE0BD410B8B985126F68129F9813C703CECA2F37C845570A8618B"
+    },
+    {
+      "path": "internal.h",
+      "sha256": "0DB840B21E504C49AA94B5FDA1BC2B4D781268A82DE0AFC24B98AEE6EAD6F18D"
+    },
+    {
+      "path": "raid\\actionbar.cpp",
+      "sha256": "FEA69FB92AB71EBDC30137BA8B40B1491DC75DC1A29BA3B7C434CB4B8836A7B4"
+    },
+    {
+      "path": "raid\\camp.cpp",
+      "sha256": "9719629AFD06A68EC344BA4F41B1A518EC08D1D15FF05155617DB9DE1FC07FF1"
+    },
+    {
+      "path": "raid\\combattext.cpp",
+      "sha256": "F52DB7D0F3C2FB7B238AB69921903EAC96798C74473E6D1B8CDF194287C7335E"
+    },
+    {
+      "path": "raid\\dungeonview.cpp",
+      "sha256": "EA18ED94651A6BD9C5EF491BEC73F7F944C80180C1057B8593FED7FD42916FC2"
+    },
+    {
+      "path": "raid\\eventscroll.cpp",
+      "sha256": "1490B297D6DE3E145A40352605BB16D774910C49ABFEFB012CED77604990D29E"
+    },
+    {
+      "path": "raid\\inventory.cpp",
+      "sha256": "26C0889E39A41025BF5A08E900E2DFDD17B2E3FE6B266F5A79CD0956E86C699C"
+    },
+    {
+      "path": "raid\\light.cpp",
+      "sha256": "58E7D25001C1C912C0FADACE390B27334B7F2BC04372FEDDC046D87D860A2FA1"
+    },
+    {
+      "path": "raid\\loot.cpp",
+      "sha256": "1DCF93CA9E3A22B8E8723F11F6C48B3E09193BB4F83595DCBE77187F63334C05"
+    },
+    {
+      "path": "raid\\quest.cpp",
+      "sha256": "04FD1FA987451AB240DC713939C309E6B8C50815E0F71DB10AC00361DCCC97FB"
+    },
+    {
+      "path": "raid\\raidmap.cpp",
+      "sha256": "8FBD74F01B0535EE16255CE8A80DE62309C8FCA4DD553844B4DE7A37CF6A023B"
+    },
+    {
+      "path": "raid\\resting.cpp",
+      "sha256": "4E811D66755DDBC7E43E6DB605B339392F180076A86E877F5D511777A8938808"
+    },
+    {
+      "path": "raid\\results.cpp",
+      "sha256": "5D784C8593A99CDDCEC7677BB07036BA5ECB2B6EC92F9CA9C97FBE0489BC0D91"
+    },
+    {
+      "path": "settings\\keymap.cpp",
+      "sha256": "58C865400941E8F42747BBF7EE88200DEB81F3554F484183F707485703806F7B"
+    },
+    {
+      "path": "settings\\modmenu.cpp",
+      "sha256": "C4EB47EAC21C3B117B1A66B152E2FAF940D5E2CD1C25566B623D87A38CB8D2E4"
+    },
+    {
+      "path": "sheet\\charsheet.cpp",
+      "sha256": "CC88F9669A0AEC644CD837343879393113FEE55273108C88B81B52E8973C8C0E"
+    },
+    {
+      "path": "sheet\\composers.cpp",
+      "sha256": "4D89CAC2D063E4385F47BF51A2525689582B21E8BA5C86DDC10589EAC6B91C72"
+    },
+    {
+      "path": "town\\agent_equipment.cpp",
+      "sha256": "4710F1716E04F58319BE0843FD0DB21F8C04DA00077C26D8E1F0D589C0128D49"
+    },
+    {
+      "path": "town\\barks.cpp",
+      "sha256": "60417ED1083244CAB96E1E1521F4D1C07F704EE0D87A7420C2ADDEF936961766"
+    },
+    {
+      "path": "town\\buildings.cpp",
+      "sha256": "43901EDCCB8C2C7ACA5F6414CB1855B10CDFEBACEEB06C9378E8A6152AAD714C"
+    },
+    {
+      "path": "town\\districts.cpp",
+      "sha256": "B9C6BB993FF9938C032FD8C0E83C3BF6C6C594987B40A6BDA4713D97FF9D68B9"
+    },
+    {
+      "path": "town\\embark.cpp",
+      "sha256": "E62FEF050E6D67E87B9D5085958AA9503302F7FF3240BD36EB2E6C17B388D7E2"
+    },
+    {
+      "path": "town\\estate.cpp",
+      "sha256": "84C81E9479ECB3DFBA25360078D503C204D909C6FF50709E2BD8A67C322C807B"
+    },
+    {
+      "path": "town\\events.cpp",
+      "sha256": "761326F5A29FD24A543C9A399406462055087890F857AEC562D3774A7C8BA1C8"
+    },
+    {
+      "path": "town\\exchange.cpp",
+      "sha256": "124D00E8D8836D394BD27709020280AA119C1D936C6C033140BCD16F2331F12D"
+    },
+    {
+      "path": "town\\map.cpp",
+      "sha256": "92A576BCCD30E5DCBAEE96BC510CCAD15651C87DE8B4146BF06CC0211FEEC841"
+    },
+    {
+      "path": "town\\party.cpp",
+      "sha256": "21770C051E85F47AA9B8F6D899CDAC696069A9995F216F0487A935579190A76A"
+    },
+    {
+      "path": "town\\provision.cpp",
+      "sha256": "EF770AC32C7E243AFE1A2F62B8BFDC52E907E4394FF6F4F616B5138E813498E7"
+    },
+    {
+      "path": "town\\trinkets.cpp",
+      "sha256": "B04249CA3096C23B10C0CB2D672DB38CE2FD6D3DF406D970B2D913727F67B924"
+    }
+  ],
+  "compilerArguments": [
+    "/nologo",
+    "/LD",
+    "/O2",
+    "/MT",
+    "/EHsc",
+    "/std:c++17",
+    "/D_CRT_SECURE_NO_WARNINGS",
+    "/I",
+    "Mod\\lib\\prism",
+    "/I",
+    "Mod\\src",
+    "/Fe:ddaccess.dll",
+    "Mod\\src\\dllmain.cpp",
+    "Mod\\src\\core\\speech.cpp",
+    "Mod\\src\\core\\gameread.cpp",
+    "Mod\\src\\core\\subtitles.cpp",
+    "Mod\\src\\core\\hooks.cpp",
+    "Mod\\src\\bridge\\agentipc.cpp",
+    "Mod\\src\\game\\gamebuild.cpp",
+    "Mod\\src\\core\\axstrings.cpp",
+    "Mod\\src\\frontend\\loading.cpp",
+    "Mod\\src\\frontend\\sharedui.cpp",
+    "Mod\\src\\frontend\\options.cpp",
+    "Mod\\src\\frontend\\dialog.cpp",
+    "Mod\\src\\frontend\\display.cpp",
+    "Mod\\src\\frontend\\tutorial.cpp",
+    "Mod\\src\\frontend\\naming.cpp",
+    "Mod\\src\\frontend\\pause.cpp",
+    "Mod\\src\\input\\synth.cpp",
+    "Mod\\src\\input\\layout.cpp",
+    "Mod\\src\\town\\estate.cpp",
+    "Mod\\src\\town\\map.cpp",
+    "Mod\\src\\town\\districts.cpp",
+    "Mod\\src\\town\\embark.cpp",
+    "Mod\\src\\town\\provision.cpp",
+    "Mod\\src\\town\\buildings.cpp",
+    "Mod\\src\\town\\party.cpp",
+    "Mod\\src\\town\\trinkets.cpp",
+    "Mod\\src\\town\\agent_equipment.cpp",
+    "Mod\\src\\town\\exchange.cpp",
+    "Mod\\src\\town\\barks.cpp",
+    "Mod\\src\\town\\events.cpp",
+    "Mod\\src\\raid\\resting.cpp",
+    "Mod\\src\\raid\\raidmap.cpp",
+    "Mod\\src\\raid\\dungeonview.cpp",
+    "Mod\\src\\raid\\actionbar.cpp",
+    "Mod\\src\\raid\\camp.cpp",
+    "Mod\\src\\raid\\loot.cpp",
+    "Mod\\src\\raid\\eventscroll.cpp",
+    "Mod\\src\\raid\\inventory.cpp",
+    "Mod\\src\\raid\\light.cpp",
+    "Mod\\src\\raid\\combattext.cpp",
+    "Mod\\src\\raid\\results.cpp",
+    "Mod\\src\\raid\\quest.cpp",
+    "Mod\\src\\sheet\\charsheet.cpp",
+    "Mod\\src\\sheet\\composers.cpp",
+    "Mod\\src\\settings\\keymap.cpp",
+    "Mod\\src\\settings\\modmenu.cpp",
+    "Mod\\src\\dlc\\color_of_madness\\wave.cpp",
+    "Mod\\src\\dlc\\butchers_circus\\dueling.cpp",
+    "Mod\\src\\dlc\\butchers_circus\\ring.cpp",
+    "Mod\\src\\dlc\\butchers_circus\\pit.cpp",
+    "Mod\\src\\dlc\\butchers_circus\\matchresults.cpp",
+    "Mod\\src\\dlc\\butchers_circus\\prizebox.cpp",
+    "Mod\\src\\dlc\\butchers_circus\\rankings.cpp",
+    "Mod\\src\\dlc\\butchers_circus\\banner.cpp",
+    "/link",
+    "Mod\\lib\\prism\\prism.lib",
+    "user32.lib",
+    "advapi32.lib"
+  ]
+}

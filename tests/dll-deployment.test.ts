@@ -12,8 +12,8 @@ for (const scenario of ['valid', 'source_changed', 'source_added', 'binary_chang
     const root = await mkdtemp(join(tmpdir(), 'dd1-deploy-'));
     t.after(() => rm(root, { recursive: true, force: true }));
     const scripts = join(root, 'scripts');
-    const mod = join(root, 'references', 'Blindest-Dungeon', 'Source', 'Mod');
-    const source = join(mod, 'src'); const build = join(mod, 'build'); const game = join(root, 'game');
+    const mod = join(root, 'native', 'Blindest-Dungeon', 'Source', 'Mod');
+    const source = join(mod, 'src'); const build = join(root, 'native', 'bin'); const game = join(root, 'game');
     for (const path of [scripts, source, build, game]) await mkdir(path, { recursive: true });
     await copyFile('scripts/deploy_agent_dll.ps1', join(scripts, 'deploy_agent_dll.ps1'));
     await writeFile(join(source, 'bridge.cpp'), 'source');

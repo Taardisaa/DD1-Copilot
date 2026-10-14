@@ -20,9 +20,9 @@ npm run plugin:package
 
 `-FromProject` 导入已有 `launcher.local.json` 与 `memory.local.json`；首次设置可显式指定游戏和存档目录。插件设置与数据库存放在本机，缓存更新不会删除档案。安装后刷新/重启 Codex；若当前聊天尚未发现工具，进入新聊天。匹配的游戏 DLL 仍需单独部署，安装插件不会安装游戏或自动开始操作。详细前提、设置覆盖规则、验收范围见 [插件安装与结构](docs/architecture/006-codex-plugin.md)。
 
-当前 0.2.4 将城镇生命标记为“当前值未核实”，补全按英雄 GUID 和物品 ID 的原生饰品装卸、库存双向核对，并审计档案、观察缓存、命令传输和部署一致性。158 项自动测试及 TypeScript 检查/构建通过；本地 DLL 编译成功。本版本需要配套新 DLL；装卸属性刷新及存档持久化仍待实机验收，不能由离线测试证明。详见 [本轮审计](docs/experiments/026-project-audit.md) 和 [生命与饰品契约](docs/architecture/007-equipment-and-health.md)。
+当前 0.2.5 补齐完整公开源码、原生二进制和安装/构建入口，游戏接口沿用 0.2.4 的生命来源标注与原生饰品核对。整合后的 TypeScript、DLL、启动器和插件构建已核对。装卸属性刷新及存档持久化仍待实机验收，不能由离线测试证明。此前接口审计见 [审计记录](docs/experiments/026-project-audit.md) 和 [生命与饰品契约](docs/architecture/007-equipment-and-health.md)。
 
-> **初版发布范围**：本仓库发布 MIT 许可的 Copilot、Game MCP、状态归约、测试和开发脚本。运行时命令依赖本地修改的 Blindest Dungeon；由于上游尚未明确允许再发布修改版源码和二进制，修改版源码、DLL、游戏文件和实机日志暂不随仓库分发。这会使当前公开版本无法单独完成端到端构建，待取得明确授权后将以保留上游历史的独立 fork 补齐。来源、依赖许可证和核查证据见 [第三方声明](THIRD_PARTY_NOTICES.md) 与 [第三方源码许可审计](docs/licensing/001-third-party-source-audit.md)。
+> **完整公开仓库**：Blindest Dungeon 已于 2026-10-14 补充 MIT 许可证。本仓现包含 Copilot/MCP/插件、修改版原生源码、构建依赖、桥接 DLL 和启动器；上游署名、MIT 文本及 Prism 等组件的独立许可证完整保留。安装或自行构建见 [完整安装与构建](docs/architecture/008-complete-public-repository.md)。游戏本体、存档、SQLite、日志和本机配置需由使用者自行提供，不属于发布物。
 
 ## 当前能力
 
@@ -197,10 +197,10 @@ npm test
 编辑器、参考项目、游戏文件或其他第三方内容；这些内容的来源和边界见
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
 
-`references/`、本地构建的 DLL、安装器、游戏存档和运行日志默认不进入公开
-仓库。Blindest Dungeon v0.10 的发布说明允许任何人查看和任意修改源码；在
-上游给出标准许可证或进一步明确再发布条件前，其修改源码和二进制继续单独
-标注，不适用本项目根目录的 MIT 许可证。
+`references/` 的其他研究用 checkout、游戏存档和运行日志不进入公开仓库。
+修改版 Blindest 源码及二进制位于 `native/`，依据上游自己的 MIT 许可证发布，
+保留 Vicorin 的署名。Prism 及其他依赖继续遵循各自许可证，完整原生组件可用
+`npm run native:verify` 核对；无需访问之前的私人备份仓库。
 
 ## 命令通道安全边界
 

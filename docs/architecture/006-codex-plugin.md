@@ -2,6 +2,8 @@
 
 ## 结构和分发边界
 
+0.2.5 起，完整公开仓库在 `native/` 提供 MIT 授权后的游戏桥接源码和配套二进制，安装见 [完整仓库说明](008-complete-public-repository.md)。插件包仍只携带自有运行时与 npm 生产依赖，原生安装是独立的显式步骤。
+
 `plugins/dd1-copilot/` 是插件模板。提供 portable `plugin.json`/`mcp.json`、当前 Codex 兼容的 `.codex-plugin/plugin.json`/`.mcp.json` 和一项 `play-darkest-dungeon` 技能。技能定义状态、动作核对、解说和复盘的使用流程，战略决策仍由模型完成。
 
 `npm run plugin:package` 在新的临时目录编译运行时，按 lockfile 复制生产依赖，并生成带内容哈希的 `package-contents.json`；成功后替换 `build/dd1-copilot`。它只复制指定模板、项目许可证和声明、编译代码与生产依赖，不打包源码工作目录、开发依赖、DLL、游戏文件、私有配置、存档或数据库。生产依赖保留各自原始许可证，不能统一声明为项目 MIT。Windows 文件短暂占用允许有限重试，失败保留错误并停止。

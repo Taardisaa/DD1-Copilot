@@ -8,27 +8,23 @@ data, trademarks, or other assets.
 ## Blindest Dungeon
 
 - Upstream: <https://github.com/Vicorin/Blindest-Dungeon>
-- Reference version: v0.10, commit `8b2d11bb48067957a7b1f48dfbe62bf76142e0f4`
+- Source baseline: v0.10, commit `8b2d11bb48067957a7b1f48dfbe62bf76142e0f4`
+- License: MIT, copyright (c) 2026 Vicorin
+- License added in commit `f9f7dacb403f6e4e5b3d568bf01c2d423e2893b7`
+  on 2026-10-14: <https://github.com/Vicorin/Blindest-Dungeon/blob/f9f7dacb403f6e4e5b3d568bf01c2d423e2893b7/LICENSE>
+- Exact license copy: [`native/Blindest-Dungeon/LICENSE`](native/Blindest-Dungeon/LICENSE)
 - Upstream statement: the v0.10 release declares the mod officially open
   source and permits anyone to inspect or modify the code in any way:
   <https://github.com/Vicorin/Blindest-Dungeon/releases/tag/v0.10>
 
-Blindest Dungeon and modifications derived from it are separate from the
-MIT-licensed DD1 Copilot code. Upstream has not specified a standard
-project-wide license. A 2026-09-26 check of the current upstream `main` tree
-also found no root `LICENSE`, `COPYING`, SPDX declaration, or explicit grant to
-redistribute modified source or compiled binaries. The v0.10 statement is
-treated as permission to inspect, modify, and build locally; it is not treated
-as permission to publish our derived source or DLL under this repository's MIT
-license.
-
-The public repository therefore excludes the upstream source tree, installers,
-compiled DLLs, and patches containing derived upstream code. This means the
-current public repository is not yet a self-contained end-to-end build. After
-the upstream author adds a standard license or gives explicit redistribution
-permission, the intended publication form is a separate fork that preserves
-upstream history, attribution, and applicable notices. Full evidence and the
-release plan are recorded in
+The MIT license permits modification and redistribution of Blindest's own
+source and compiled derivatives, subject to preserving the copyright and
+permission notice. This supersedes the earlier missing-license restriction.
+Our modified source snapshot is included under `native/Blindest-Dungeon`, with
+prebuilt bridge and launcher under `native/bin`. Upstream attribution remains
+separate from the root license's attribution to DD1 Copilot. Origin, source
+baseline, license commit, file hashes and binaries are recorded in
+`native/manifest.json`. Verification and distribution details are recorded in
 [`docs/licensing/001-third-party-source-audit.md`](docs/licensing/001-third-party-source-audit.md).
 
 ### Prism speech library bundled by Blindest Dungeon
@@ -38,9 +34,15 @@ The Blindest Dungeon source tree includes Prism headers and notices under
 separate notices for simdutf (Apache-2.0), Moderncom (MIT), dr_wav (public
 domain option), Djinni (Apache-2.0), concurrentqueue (simplified BSD), and
 {fmt} (MIT). These notices cover those components only and do not supply a
-license for Blindest Dungeon's own code. Any future distribution of the
-modified Blindest component must preserve the relevant Prism `NOTICE` and
-`LICENSES` material.
+license for Blindest Dungeon's own code. The full Prism `NOTICE` and `LICENSES`
+are preserved at `native/Blindest-Dungeon/Source/Mod/lib/prism`. The unchanged
+Prism 0.18.2 release DLL matches the official Windows x64 release; its original
+source archive is included as `native/prism-source-v0.18.2.tar.gz` and is also
+available from <https://github.com/ethindp/prism/releases/tag/v0.18.2>.
+`native/bin/DD1-THIRD-PARTY-NOTICES.txt` contains the MIT license, all bundled
+Prism license texts and the Prism source-availability notice for installation
+alongside the binaries. These component licenses remain applicable; the
+distribution as a whole is not relabeled exclusively MIT.
 
 ## Darkest Dungeon Save Editor
 
