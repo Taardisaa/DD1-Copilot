@@ -1,6 +1,34 @@
 # DD1 Copilot
 
-《Darkest Dungeon 1》的模型操作与决策辅助层。DD1 Copilot 为 Codex 整理当前决策所需事实，把语义动作落实为经过核对的游戏操作，并维护跨远征的英雄档案与复盘。Game MCP、Blindest 适配和命名管道是支撑 Copilot 的底层组件。
+简体中文 | [English](README.en.md)
+
+**让 AI 通过 Codex 插件与 MCP 接口自主游玩《Darkest Dungeon 1》。** 提供实时游戏状态、操作结果核对和长期战役记忆。
+
+AI 负责城镇经营、出征准备、路线选择和每一次战斗决策；DD1 Copilot 整理当前决策所需事实，执行语义动作、等待游戏结果并核对结算，同时维护跨远征的英雄档案与复盘。项目需要接入 Codex 等外部 AI 客户端，本身不内置自动战斗策略。
+
+## 快速开始
+
+需要 Windows、Node.js 24+、自行安装的《Darkest Dungeon 1》和自己的存档。使用已编译组件无需 MSVC；自行编译原生 DLL/启动器需要 MSVC C++ 工具与 Windows SDK。将示例路径替换为自己的游戏和存档目录，安装时先关闭游戏。
+
+```powershell
+npm ci
+npm run native:verify
+.\scripts\install-native.ps1 -GameDirectory 'C:\your-game\DarkestDungeon\_windows\win64' -CheckOnly
+.\scripts\install-native.ps1 -GameDirectory 'C:\your-game\DarkestDungeon\_windows\win64'
+npm run plugin:package
+.\scripts\configure-plugin.ps1 -GameDirectory 'C:\your-game\DarkestDungeon\_windows\win64' -SaveDirectory 'C:\your-save\profile_2' -CampaignId 'my-campaign'
+.\scripts\install-plugin.ps1
+```
+
+安装后刷新/重启 Codex，使用匹配的游戏目录启动：
+
+```powershell
+.\start_dd1_agent.cmd -GameDirectory 'C:\your-game\DarkestDungeon\_windows\win64'
+```
+
+进入绑定的存档后，可以要求 AI 查看当前状态、解释关键决策并继续游戏。完整的预编译包用法、自行构建和备份说明见 [安装与构建](docs/architecture/008-complete-public-repository.md)。
+
+## 项目文档
 
 版本变化和当前待实机验收项见 [`CHANGELOG.md`](CHANGELOG.md)。当前 ID 接口和分层见 [`ID 动作契约`](docs/architecture/003-id-action-contract.md)，本轮审计见 [`审计记录`](docs/experiments/016-id-abstraction-audit.md)。
 
@@ -64,7 +92,7 @@ npm run observe:log -- "C:\path\to\DarkestDungeon\_windows\win64\ddaccess-debug.
 npm run observe:log -- "C:\path\to\DarkestDungeon\_windows\win64\ddaccess-debug.log" --from-start
 ```
 
-## 启动只读 Game MCP
+## 启动底层 Game MCP
 
 设置 Blindest 日志路径后启动 stdio MCP：
 
@@ -98,10 +126,11 @@ $env:DD1_COMMAND_PIPE = "\\.\pipe\dd1-agent-bridge"
 npm run copilot
 ```
 
-当前工具为八个：
+当前工具为九个：
 
 - `get_state`：返回面向当前选择的 `decision`，以及必要的城镇或战斗事实；
 - `get_tactical_state`：战斗中始终返回当前技能完整说明和全体动态状态；角色详情、抗性、增益与战斗历史只在首次出现或变化时返回；
+- `refresh_state`：显式请求新的只读游戏快照，用于手动接管后或不确定结果的重新核对；
 - `act`：接受一个模型已经决定的语义动作，并完成它所需的全部机械步骤；
 - `get_briefing`：汇总近期或本次会话的动作结果；
 - `get_campaign_resume`：读取跨会话英雄档案、远征、近期决策和复盘；
@@ -144,7 +173,7 @@ npm run copilot
 
 房间或走廊里存在活动物件时，`decision` 会先给出接近或交互动作，暂时隐藏继续前进和路线选择。事件界面只会把游戏内存已确认兼容的背包物品列为 `use_item_on_event`，以免误耗补给。
 
-出征和补给界面通过 `advisories.prepare_trinkets` 提醒配置当前队伍的饰品，按英雄 GUID 显示两格装备，并区分已装备、空槽和未知。当前尚无经过实机核验的饰品装卸动作，需要人工协助配置。
+出征和补给界面通过 `advisories.prepare_trinkets` 提醒配置当前队伍的饰品，按英雄 GUID 显示两格装备，并区分已装备、空槽和未知。原生装卸接口已实现，要求完整库存快照及可用的原生能力；属性刷新及存档持久化仍待实机核验，边界见 [生命与饰品契约](docs/architecture/007-equipment-and-health.md)。
 
 战利品窗口在背包已满且目标物品确实无法并入现有堆叠时，才会提供 `replace_inventory_with_loot(inventorySlot, itemIndex)`，由 Copilot 完成丢弃指定背包格、返回战利品窗口和拾取指定物品。单件拾取后会立即刷新背包和剩余战利品，避免下一次决策沿用拾取前缓存。低于 50 的光照会在 `advisories` 中给出显著提示，并附带当前火把数量；是否点火仍由模型决定。
 
@@ -186,13 +215,13 @@ npm run build
 npm test
 ```
 
-维护者若另外持有本地 Blindest Dungeon 源码树，可运行其 `Mod\build.ps1 -NoDeploy` 构建 DLL；该第三方源码树不在本仓库内。新的斗技场实战接口仍需在练习赛中完成实机验收后再视为可用。
+公开仓库已包含修改版 Blindest 源码和编译依赖，运行 `.\scripts\build-native.ps1` 可同时编译 DLL 和启动器，构建不会自动部署到游戏。新的斗技场实战接口仍需在练习赛中完成实机验收后再视为可用。
 
 实机存档、解码结果和日志位于 `fixtures/captures/`，默认不会被 Git 跟踪。
 
 ## 许可证与第三方组件
 
-本项目原创的 MCP、Copilot、中间层、测试、脚本、文档以及未来的 Codex
+本项目原创的 MCP、Copilot、中间层、测试、脚本、文档以及 Codex
 插件采用 [MIT License](LICENSE)。MIT 许可证不覆盖 Blindest Dungeon、存档
 编辑器、参考项目、游戏文件或其他第三方内容；这些内容的来源和边界见
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
