@@ -74,12 +74,13 @@ The reference repository remains outside the public repository.
 The source repository declares, but does not vendor, these npm packages.
 The generated local plugin package bundles the production dependency graph
 selected by `package-lock.json`, currently `@modelcontextprotocol/server`,
-`@modelcontextprotocol/core` and `zod`, with each package's original license
+`@modelcontextprotocol/core`, `@opentelemetry/api` and `zod`, with each package's original license
 file, notices and README intact. Development tools are excluded from the plugin.
 
 - `@modelcontextprotocol/server` and `@modelcontextprotocol/core`: npm metadata
   identifies MIT, but the installed 2.1.0 LICENSE describes an Apache-2.0/MIT
   transition and CC-BY-4.0 for documentation; the full bundled license controls
+- `@opentelemetry/api`: Apache-2.0
 - `zod`: MIT
 - `@types/node`: MIT
 - `tsx`: MIT

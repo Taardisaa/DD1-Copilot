@@ -45,7 +45,7 @@ test('relocated packaged plugin speaks MCP, reads state, releases ownership and 
   assert.equal(packageResult.code, 0, packageResult.output);
   const source = join(process.cwd(), 'build', 'dd1-copilot');
   const manifest = JSON.parse(await readFile(join(source, 'package-contents.json'), 'utf8'));
-  assert.deepEqual(manifest.dependencies.map((row: { name: string }) => row.name).sort(), ['@modelcontextprotocol/core', '@modelcontextprotocol/server', 'zod']);
+  assert.deepEqual(manifest.dependencies.map((row: { name: string }) => row.name).sort(), ['@modelcontextprotocol/core', '@modelcontextprotocol/server', '@opentelemetry/api', 'zod']);
   for (const file of manifest.files) assert.doesNotMatch(file.path, /^(?:references|backups|runs|fixtures)\/|\.(?:dll|exe|jar|sqlite|db|log)$|\.local\.json$/u);
   assert.equal(manifest.files.some((file: { path: string }) => file.path.endsWith('typescript/bin/tsc')), false);
   const directory = await mkdtemp(join(tmpdir(), 'dd1-plugin 搬家 '));

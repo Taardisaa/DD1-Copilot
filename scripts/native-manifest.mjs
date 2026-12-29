@@ -39,7 +39,7 @@ export async function verifyNative(directory = native) {
   if (sourceFiles.length !== build.nativeSources.length) throw new Error('Native source inventory mismatch.');
   const seen = new Set();
   for (const entry of build.nativeSources) {
-    const path = inside(mod, entry.path); const key = path.toLowerCase();
+    const path = inside(mod, entry.path.replaceAll('\\', '/')); const key = path.toLowerCase();
     if (seen.has(key) || hash(await readFile(path)) !== entry.sha256) throw new Error(`Native source/build mismatch: ${entry.path}`);
     seen.add(key);
   }
