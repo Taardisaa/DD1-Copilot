@@ -98,3 +98,7 @@ Darkest Dungeon and its game data, names, and trademarks belong to their
 respective owners. DD1 Copilot is an unofficial project and is not
 affiliated with or endorsed by Red Hook Studios or the upstream projects named
 above.
+
+## Optional macOS save reader
+
+The local build script downloads [ddsavelib 0.1.1](https://crates.io/crates/ddsavelib/0.1.1) by robojumper (MIT OR Apache-2.0), verifies its checksum and removes two obsolete Rust feature gates in the build directory. This repository does not include the crate, a decoder binary, or any game assets.

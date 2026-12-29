@@ -1,4 +1,4 @@
-**[macOS 实验版安装与使用](docs/macos.md)** · **[macOS 开发路线图](ROADMAP.md)** · 支持游戏实时截图、悬停和点击。下方原版说明适用于 Windows。
+**[macOS 实验版安装与使用](docs/macos.md)** · **[macOS 开发路线图](ROADMAP.md)** · 支持实时战斗读取、截图、悬停和点击。[实战记录](docs/macos-combat.md)下方原版说明适用于 Windows。
 
 # DD1 Copilot
 
